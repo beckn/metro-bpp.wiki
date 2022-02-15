@@ -1,4 +1,4 @@
-# Building the application on docker:
+# Building the application using docker:
 Run the following command :
 `docker build . -t metro-bpp`
 
